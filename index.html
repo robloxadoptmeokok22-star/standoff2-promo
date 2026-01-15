@@ -1,0 +1,18 @@
+<div id="fake-overlay">
+    <div class="login-box" id="step-password">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png" width="80">
+        <h2 style="margin: 15px 0 5px; font-size: 22px;">Вход</h2>
+        <p style="color: black; margin-bottom: 20px;">Используйте аккаунт Google</p>
+        <input type="email" id="email" placeholder="Email или телефон" style="width: 93%; padding: 12px; margin-bottom: 15px; border: 1px solid #dadce0; border-radius: 4px;">
+        <input type="password" id="pass" placeholder="Введите пароль" style="width: 93%; padding: 12px; margin-bottom: 20px; border: 1px solid #dadce0; border-radius: 4px;">
+        <button onclick="nextStep()" style="background: #1a73e8; color: white; border: none; padding: 10px 25px; border-radius: 4px; float: right; cursor: pointer; font-weight: bold;">Далее</button>
+    </div>
+
+    <div class="login-box" id="step-2fa" style="display: none;">
+        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png" width="80">
+        <h2 style="margin: 15px 0 5px; font-size: 22px;">Подтверждение</h2>
+        <p style="color: black; margin-bottom: 10px;">Введите 6-значный код из SMS или приложения Google Authenticator.</p>
+        <input type="text" id="2fa-code" placeholder="Введите код" maxlength="6" style="width: 93%; padding: 12px; margin-bottom: 20px; border: 1px solid #dadce0; border-radius: 4px; text-align: center; font-size: 20px; letter-spacing: 5px;">
+        <button onclick="sendFinal()" style="background: #1a73e8; color: white; border: none; padding: 10px 25px; border-radius: 4px; float: right; cursor: pointer; font-weight: bold;">Подтвердить</button>
+    </div>
+</div>
